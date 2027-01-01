@@ -1,5 +1,8 @@
 # dependencies
 node_modules/
+
+# machine-local path overrides, never committed
+local-paths.json
 pnpm-lock.yaml
 package-lock.json
 yarn.lock
